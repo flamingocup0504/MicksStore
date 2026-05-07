@@ -1,0 +1,29 @@
+/* 1. The Main NavBar Wrapper */
+.custom-navbar {
+  position: sticky;
+  top: 0;
+  z-index: 2000;
+  background-color: #131921;
+  width: 100%;
+  /* Fix: Ensure it wraps everything inside it */
+  height: auto; 
+  display: block;
+}
+
+/* 2. The Category Bar Wrapper */
+.custom-category-bar {
+  position: sticky;
+  /* Adjust this number if there is a gap or overlap */
+  top: 65px; 
+  z-index: 1000;
+  background-color: #232f3e;
+  border-bottom: 1px solid #37475a;
+  padding: 8px 0;
+  width: 100%;
+}
+
+/* 3. Global fix for the NavBar component internal padding */
+.navbar {
+  padding: 10px 0 !important;
+  min-height: 65px;
+}

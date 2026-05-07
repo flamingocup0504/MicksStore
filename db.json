@@ -1,0 +1,378 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Mick's Mechanical Keyboard",
+      "price": 95,
+      "category": "Tech",
+      "image": "https://images.unsplash.com/photo-1511467687858-23d96c32e4ae?w=500",
+      "description": "Premium tactile switches with customizable RGB lighting.",
+      "deliveryDate": "Thursday, April 30",
+      "rating": 5,
+      "reviews": []
+    },
+    {
+      "id": "2",
+      "name": "Pro Gaming Mouse",
+      "price": 49.99,
+      "category": "Tech",
+      "image": "https://images.unsplash.com/photo-1631749352438-7d576312185d?q=80&w=1331&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D?w=500",
+      "description": "High DPI precision sensor with ergonomic thumb rest.",
+      "deliveryDate": "Friday, May 1",
+      "rating": 4,
+      "reviews": []
+    },
+    {
+      "id": "3",
+      "name": "Aluminum Laptop Stand",
+      "price": 29.99,
+      "category": "Tech",
+      "image": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=500",
+      "description": "Improve your posture and cooling with this sleek stand.",
+      "deliveryDate": "Monday, May 4",
+      "rating": 4,
+      "reviews": []
+    },
+    {
+      "id": "4",
+      "name": "Ultra-Wide Monitor",
+      "price": 349.99,
+      "category": "Tech",
+      "image": "https://images.unsplash.com/photo-1551645120-d70bfe84c826?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D?w=500",
+      "description": "34-inch curved display for ultimate productivity.",
+      "deliveryDate": "Tuesday, May 5",
+      "rating": 5,
+      "reviews": []
+    },
+    {
+      "id": "5",
+      "name": "Noise Cancelling Headphones",
+      "price": 199.99,
+      "category": "Tech",
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500",
+      "description": "Immersive sound with industry-leading noise cancellation.",
+      "deliveryDate": "Wednesday, May 6",
+      "rating": 5,
+      "reviews": []
+    },
+    {
+      "id": "6",
+      "name": "Smart Fitness Watch",
+      "price": 129,
+      "category": "Tech",
+      "image": "https://images.unsplash.com/photo-1575311373937-040b8e1fd5b6?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTR8fHNtYXJ0JTIwd2F0Y2h8ZW58MHx8MHx8fDA%3D?w=500",
+      "description": "Track your workouts, heart rate, and sleep patterns.",
+      "deliveryDate": "Monday, May 4",
+      "rating": 4,
+      "reviews": []
+    },
+    {
+      "id": "7",
+      "name": "Portable Power Bank",
+      "price": 39.95,
+      "category": "Tech",
+      "image": "https://images.unsplash.com/photo-1745889763764-a13bc5028c4d?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTZ8fHBvcnRhYmxlJTIwY2hhcmdlcnxlbnwwfHwwfHx8MA%3D%3D?w=500",
+      "description": "20,000mAh capacity to keep your devices charged on the go.",
+      "deliveryDate": "Thursday, April 30",
+      "rating": 5,
+      "reviews": []
+    },
+    {
+      "id": "8",
+      "name": "LED Desk Lamp",
+      "price": 24.99,
+      "category": "Furniture",
+      "image": "https://images.unsplash.com/photo-1708513427809-728a7913fc9f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8bGVkJTIwZGVzayUyMGxhbXB8ZW58MHx8MHx8fDA%3D?w=500",
+      "description": "Adjustable brightness and color temperature for late-night coding.",
+      "deliveryDate": "Friday, May 1",
+      "rating": 5,
+      "reviews": []
+    },
+    {
+      "id": "9",
+      "name": "Wireless Charging Pad",
+      "price": 19.99,
+      "category": "Tech",
+      "image": "https://images.unsplash.com/photo-1591290619618-904f6dd935e3?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8d2lyZWxlc3MlMjBjaGFyZ2VyfGVufDB8fDB8fHww?w=500",
+      "description": "Fast charging for all Qi-enabled smartphones.",
+      "deliveryDate": "Monday, May 4",
+      "rating": 3,
+      "reviews": []
+    },
+    {
+      "id": "10",
+      "name": "Ergonomic Office Chair",
+      "price": 259,
+      "category": "Furniture",
+      "image": "https://images.unsplash.com/photo-1580480055273-228ff5388ef8?w=500",
+      "description": "Lumbar support and breathable mesh for all-day comfort.",
+      "deliveryDate": "Wednesday, May 6",
+      "rating": 5,
+      "reviews": []
+    },
+    {
+      "id": "11",
+      "name": "4K Web Cam",
+      "price": 79.99,
+      "category": "Tech",
+      "image": "https://images.unsplash.com/photo-1629429407756-446d66f5b24e?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8d2ViJTIwY2FtfGVufDB8fDB8fHww?w=500",
+      "description": "Crystal clear video for meetings and streaming.",
+      "deliveryDate": "Thursday, April 30",
+      "rating": 4,
+      "reviews": []
+    },
+    {
+      "id": "12",
+      "name": "Minimalist Desk Pad",
+      "price": 22,
+      "category": "Furniture",
+      "image": "https://images.unsplash.com/photo-1616832362542-295a8648a351?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8bW91c2UlMjBwYWR8ZW58MHx8MHx8fDA%3D?w=500",
+      "description": "Felt surface to protect your desk and improve mouse glide.",
+      "deliveryDate": "Friday, May 1",
+      "rating": 5,
+      "reviews": []
+    },
+    {
+      "id": "13",
+      "name": "External SSD (1TB)",
+      "price": 115,
+      "category": "Tech",
+      "image": "https://images.unsplash.com/photo-1720048170832-7bc1d7c9fb0f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8ZXRlcm5hbCUyMHNzZHxlbnwwfHwwfHx8MA%3D%3D?w=500",
+      "description": "Lightning-fast data transfer in a pocket-sized design.",
+      "deliveryDate": "Tuesday, May 5",
+      "rating": 5,
+      "reviews": []
+    },
+    {
+      "id": "14",
+      "name": "Grass-Fed Ribeye Steak (2-Pack)",
+      "price": 34.99,
+      "category": "Food",
+      "image": "https://images.unsplash.com/photo-1588347818036-558601350947?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fHN0ZWFrfGVufDB8fDB8fHww?w=500",
+      "description": "Premium 16oz cuts, high protein for performance diets.",
+      "deliveryDate": "Tomorrow",
+      "rating": 4.9,
+      "reviews": []
+    },
+    {
+      "id": "15",
+      "name": "Ergonomic Gaming Desk",
+      "price": 189,
+      "category": "Furniture",
+      "image": "https://images.unsplash.com/photo-1593640408182-31c70c8268f5?w=500",
+      "description": "Large surface area for dual monitors and cable management.",
+      "deliveryDate": "5 days",
+      "rating": 4.5,
+      "reviews": []
+    },
+    {
+      "id": "16",
+      "name": "Bulk Performance Whey Protein",
+      "price": 62.99,
+      "category": "Food",
+      "image": "https://images.unsplash.com/photo-1693996045899-7cf0ac0229c7?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8cHJvdGVpbiUyMHBvd2RlcnxlbnwwfHwwfHx8MA%3D%3D?w=500",
+      "description": "5lbs of 100% Whey Protein to help hit your daily macro goals.",
+      "deliveryDate": "Tomorrow",
+      "rating": 4.8,
+      "reviews": []
+    },
+    {
+      "id": "17",
+      "name": "Organic Jasmine Rice (20lb)",
+      "price": 28.5,
+      "category": "Food",
+      "image": "https://images.unsplash.com/photo-1586201375761-83865001e31c?w=500",
+      "description": "Clean carb source for bulk meals.",
+      "deliveryDate": "3 days",
+      "rating": 4.8,
+      "reviews": []
+    },
+    {
+      "id": "21",
+      "name": "Anodized Metal Mac Mini Dock",
+      "price": 79,
+      "category": "Tech",
+      "image": "https://th.bing.com/th/id/OIP.auNcNWs3gwHTHRM6XCXG_QHaD4?w=344&h=180&c=7&r=0&o=7&pid=1.7&rm=3?w=500",
+      "description": "Expand your ports and storage with this sleek matching dock.",
+      "deliveryDate": "2 days",
+      "rating": 4.8,
+      "reviews": []
+    },
+    {
+      "id": "22",
+      "name": "Distressed Canvas Tote Bag",
+      "price": 28,
+      "category": "Bags",
+      "image": "https://th.bing.com/th/id/OIP.t8Ueo58XV-RwzLtnkhNWZwHaHa?w=174&h=180&c=7&r=0&o=7&pid=1.7&rm=3?w=500",
+      "description": "Heavy-duty canvas for carrying your laptop and gear around campus.",
+      "deliveryDate": "Next Day",
+      "rating": 4.5,
+      "reviews": []
+    },
+    {
+      "id": "23",
+      "name": "Cold Brew Coffee Maker",
+      "price": 35,
+      "category": "Appliances",
+      "image": "https://www.thegreenhead.com/imgs/xl/dash-rapid-cold-brew-coffee-maker-9-minutes-xl.jpg?w=500",
+      "description": "One-liter glass carafe for smooth, low-acid caffeine hits.",
+      "deliveryDate": "3 days",
+      "rating": 4.9,
+      "reviews": []
+    },
+    {
+      "id": "24",
+      "name": "RGB Light Bars (2-Pack)",
+      "price": 65,
+      "category": "Tech",
+      "image": "https://www.bing.com/th?id=OPHS.jGeMRyj5WHBf8Q474C474&o=5&pid=21.1&w=128&h=128&qlt=100&dpr=0.8&bw=6&bc=FFFFFF?w=500",
+      "description": "Smart ambient lighting that syncs with your monitor colors.",
+      "deliveryDate": "Thursday, May 7",
+      "rating": 4.7,
+      "reviews": []
+    },
+    {
+      "id": "25",
+      "name": "Blackout Compression Tee",
+      "price": 32,
+      "category": "Clothes",
+      "image": "https://th.bing.com/th/id/OIP.2YOp_htkwlZVItOJE0HwVAHaHa?w=197&h=197&c=7&r=0&o=7&pid=1.7&rm=3?w=500",
+      "description": "Moisture-wicking tech fabric for high-intensity training.",
+      "deliveryDate": "Next Day",
+      "rating": 4.6,
+      "reviews": []
+    },
+    {
+      "id": "26",
+      "name": "Acoustic Desk Dividers",
+      "price": 110,
+      "category": "Furniture",
+      "image": "https://th.bing.com/th/id/OIP.R3NtU9xaD8cNGrjODiqPqgHaHa?w=185&h=186&c=7&r=0&o=7&pid=1.7&rm=3?w=500",
+      "description": "Sound-absorbing felt panels to help you focus in shared spaces.",
+      "deliveryDate": "5 days",
+      "rating": 4.4,
+      "reviews": []
+    },
+    {
+      "id": "27",
+      "name": "Electric Gooseneck Kettle",
+      "price": 89.99,
+      "category": "Appliances",
+      "image": "https://th.bing.com/th/id/OIP.xvxwxUydUgxw789LBRkk1gHaFy?w=258&h=201&c=7&r=0&o=7&pid=1.7&rm=3?w=500",
+      "description": "Precision pour control with digital temperature settings.",
+      "deliveryDate": "2 days",
+      "rating": 5,
+      "reviews": []
+    },
+    {
+      "id": "29",
+      "name": "Pocket-Sized Drone (4K)",
+      "price": 299,
+      "category": "Tech",
+      "image": "https://th.bing.com/th/id/OIP.IJDkQ1fyvpeZwdYlUiPMyAHaE8?w=273&h=182&c=7&r=0&o=7&pid=1.7&rm=3?w=500",
+      "description": "Ultra-lightweight drone with GPS and high-wind resistance.",
+      "deliveryDate": "Monday, May 11",
+      "rating": 4.3,
+      "reviews": []
+    },
+    {
+      "id": "30",
+      "name": "Raw Natural Almonds (2lb)",
+      "price": 18,
+      "category": "Food",
+      "image": "https://images.unsplash.com/photo-1508061253366-f7da158b6d46?w=500&q=80",
+      "description": "Unsalted, high-protein snack for the office desk drawer.",
+      "deliveryDate": "Next Day",
+      "rating": 4.9,
+      "reviews": []
+    }
+  ],
+  "orders": [
+    {
+      "id": "HLkXPPACfvM",
+      "date": "5/6/2026",
+      "total": "99.98",
+      "items": [
+        {
+          "id": "QNe4jK3Nsy0",
+          "name": "Pro Gaming Mouse",
+          "price": 49.99,
+          "category": "Tech",
+          "image": "https://images.unsplash.com/photo-1631749352438-7d576312185d?q=80&w=1331&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D?w=500",
+          "description": "High DPI precision sensor with ergonomic thumb rest.",
+          "deliveryDate": "Friday, May 1",
+          "rating": 4,
+          "reviews": [],
+          "productId": "2",
+          "quantity": 2
+        }
+      ],
+      "paymentId": "pm_1TUHtGPrTrb2Ca2AdXYnc6Az"
+    }
+  ],
+  "sessions": [],
+  "user": {
+    "name": "Mick",
+    "email": "mick@sju.edu",
+    "password": "1234!password",
+    "avatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=200",
+    "bio": "Coding at St. Joe's. Mechanical keyboard enthusiast.",
+    "joinDate": "April 2024",
+    "isPlus": true
+  },
+  "paymentMethods": [
+    {
+      "id": "pm_1",
+      "brand": "Visa",
+      "last4": "4242",
+      "expMonth": 12,
+      "expYear": 2028,
+      "isDefault": true
+    }
+  ],
+  "promotions": [
+    {
+      "id": "1",
+      "title": "Tech Haven",
+      "description": "Upgrade your setup with the latest high-performance gadgets and professional gear.",
+      "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1200",
+      "categoryTarget": "Tech"
+    },
+    {
+      "id": "2",
+      "title": "Delicious Food",
+      "description": "Explore gourmet snacks and fresh finds delivered straight to your kitchen.",
+      "image": "https://images.unsplash.com/photo-1498837167922-ddd27525d352?w=1200",
+      "categoryTarget": "Food"
+    }
+  ],
+  "cart": [
+    {
+      "id": "wGbEN558Olo",
+      "name": "Pro Gaming Mouse",
+      "price": 49.99,
+      "category": "Tech",
+      "image": "https://images.unsplash.com/photo-1631749352438-7d576312185d?q=80&w=1331&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D?w=500",
+      "description": "High DPI precision sensor with ergonomic thumb rest.",
+      "deliveryDate": "Friday, May 1",
+      "rating": 4,
+      "reviews": [],
+      "productId": "2",
+      "quantity": 2
+    },
+    {
+      "id": "1tyV3cAwZQA",
+      "name": "Aluminum Laptop Stand",
+      "price": 29.99,
+      "category": "Tech",
+      "image": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=500",
+      "description": "Improve your posture and cooling with this sleek stand.",
+      "deliveryDate": "Monday, May 4",
+      "rating": 4,
+      "reviews": [],
+      "productId": "3",
+      "quantity": 1
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
